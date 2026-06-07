@@ -289,6 +289,4 @@ docker build -t remote-browser-chromium:latest ./docker/chromium
 - [ ] Mobile touch event support
 - [ ] Kubernetes deployment manifests
 
-## License
 
-MIT
