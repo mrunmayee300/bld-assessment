@@ -1,0 +1,16 @@
+{
+  "name": "remote-browser-control",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mini TeamViewer-like remote Chromium browser control system",
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c blue,green \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "start": "concurrently -n backend,frontend -c blue,green \"npm run start --prefix backend\" \"npm run start --prefix frontend\"",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "build:chromium": "docker build -t remote-browser-chromium:latest ./docker/chromium"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
